@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Book Store - New Arrivals</title>
+  <style>
+    body { margin:0; font-family:Arial,sans-serif; background:#f8f8f8; }
+    header { background:#6a0dad; padding:15px; text-align:center; color:white; }
+    header img { width:80px; vertical-align:middle; }
+    header h1 { display:inline-block; margin:0; padding-left:10px; font-size:28px; }
+    nav { background:#4b0082; display:flex; justify-content:center; padding:10px; }
+    nav a { color:white; text-decoration:none; margin:0 15px; font-size:18px; }
+    nav a:hover { color:yellow; }
+    .section-title { font-size:22px; font-weight:bold; margin:30px 20px 10px; color:#333; }
+    .book-list { display:flex; flex-wrap:wrap; justify-content:center; margin:0 20px 40px; }
+    .book { background:white; border-radius:10px; box-shadow:0px 2px 6px rgba(0,0,0,0.2);
+            margin:15px; width:200px; padding:15px; text-align:center; transition:transform 0.3s; }
+    .book:hover { transform:scale(1.05); }
+    .book img { width:150px; height:220px; object-fit:cover; border-radius:5px; }
+    .book h3 { font-size:16px; margin:10px 0 5px; }
+    .book p { margin:3px 0; font-size:14px; }
+    .price { font-size:16px; color:red; font-weight:bold; }
+    .old-price { text-decoration:line-through; color:gray; font-size:14px; margin-left:5px; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo">
+    <h1>Online Book Store</h1>
+  </header>
+  <nav>
+    <a href="books.html">Home</a>
+    <a href="newarrivals.html">New Arrivals</a>
+    <a href="children.html">Children Books</a>
+    <a href="oldbooks.html">Old Books</a>
+  </nav>
+
+  <div class="section-title">🆕 New Arrivals</div>
+  <section class="book-list">
+    <div class="book">
+      <img src="https://covers.openlibrary.org/b/id/12984924-L.jpg" alt="Book">
+      <h3>Spare</h3><p>Prince Harry</p>
+      <p><span class="price">₹899</span> <span class="old-price">₹1199</span></p>
+    </div>
+    <div class="book">
+      <img src="https://covers.openlibrary.org/b/id/13148907-L.jpg" alt="Book">
+      <h3>Tomorrow, and Tomorrow, and Tomorrow</h3><p>Gabrielle Zevin</p>
+      <p><span class="price">₹699</span> <span class="old-price">₹999</span></p>
+    </div>
+    <div class="book">
+      <img src="https://covers.openlibrary.org/b/id/12982898-L.jpg" alt="Book">
+      <h3>The Light We Carry</h3><p>Michelle Obama</p>
+      <p><span class="price">₹799</span> <span class="old-price">₹1099</span></p>
+    </div>
+  </section>
+</body>
+</html>

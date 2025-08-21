@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Book Store - Home</title>
+  <style>
+    body { margin:0; font-family:Arial,sans-serif; background:#f8f8f8; }
+    header { background:#6a0dad; padding:15px; text-align:center; color:white; }
+    header h1 { margin:0; font-size:30px; }
+    nav { background:#4b0082; display:flex; justify-content:center; padding:10px; }
+    nav a { color:white; text-decoration:none; margin:0 15px; font-size:18px; }
+    nav a:hover { color:yellow; }
+    .banner { width:100%; height:350px; background:url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover no-repeat; display:flex; justify-content:center; align-items:center; color:white; font-size:40px; font-weight:bold; text-shadow:2px 2px 5px black; }
+    .categories { display:flex; justify-content:space-around; margin:40px 20px; }
+    .category { background:white; width:300px; border-radius:10px; box-shadow:0px 2px 6px rgba(0,0,0,0.2); padding:20px; text-align:center; transition:transform 0.3s; }
+    .category:hover { transform:scale(1.05); }
+    .category img { width:100%; height:200px; object-fit:cover; border-radius:8px; }
+    .category h2 { margin:15px 0 10px; color:#4b0082; }
+    .category a { display:inline-block; margin-top:10px; padding:10px 20px; background:#6a0dad; color:white; text-decoration:none; border-radius:5px; }
+    .category a:hover { background:#4b0082; }
+    footer { background:#6a0dad; color:white; text-align:center; padding:15px; margin-top:40px; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Online Book Store</h1>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="books.html">Home</a>
+    <a href="newarrivals.html">New Arrivals</a>
+    <a href="children.html">Children Books</a>
+    <a href="oldbooks.html">Old Books</a>
+  </nav>
+
+  <!-- Banner -->
+  <div class="banner">Welcome to Online Book Store</div>
+
+  <!-- Categories Section -->
+  <section class="categories">
+    <div class="category">
+      <img src="https://covers.openlibrary.org/b/id/12984924-L.jpg" alt="New Arrivals">
+      <h2>New Arrivals</h2>
+      <p>Check out the latest collection of books.</p>
+      <a href="newarrivals.html">Explore</a>
+    </div>
+    <div class="category">
+      <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg" alt="Children Books">
+      <h2>Children Books</h2>
+      <p>Fun and exciting books for kids.</p>
+      <a href="children.html">Explore</a>
+    </div>
+    <div class="category">
+      <img src="https://covers.openlibrary.org/b/id/7222246-L.jpg" alt="Old Books">
+      <h2>Old Books</h2>
+      <p>Discover timeless classics and second-hand books.</p>
+      <a href="oldbooks.html">Explore</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Online Book Store | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

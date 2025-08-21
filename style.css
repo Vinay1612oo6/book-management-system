@@ -1,0 +1,36 @@
+/* External CSS */
+
+/* Background, Fonts, Text */
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header & Nav */
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: yellow;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* Box Model Example */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* Internal text highlight */
+.highlight {
+    background-color: yellow;
+    font-size: 18px;
+}
